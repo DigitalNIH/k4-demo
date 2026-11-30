@@ -604,9 +604,62 @@ button.k4btn.go svg,button.k4btn svg{color:var(--indigo)}
 button.k4btn.go svg[class]{color:var(--indigo)}
 .k4av,.k4orb-lg{border-radius:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cg stroke='%23815DB4' stroke-width='.45' stroke-linejoin='round'%3E%3Cpath d='M12 1.6 21 6.8 12 12 3 6.8Z' fill='%23E6DFF0'/%3E%3Cpath d='M3 6.8 12 12v10.4L3 17.2Z' fill='%23C0C0E2'/%3E%3Cpath d='M21 6.8 12 12v10.4l9-5.2Z' fill='%238C74C4'/%3E%3C/g%3E%3C/svg%3E") center/contain no-repeat;box-shadow:none}
 .k4h .k4av{width:34px;height:34px}
+/* Soft demo gate (client-side only — GitHub Pages has no server auth) */
+html.gated body>*:not(#gate){display:none!important}
+#gate{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:var(--navy);color:var(--on);padding:24px}
+#gate .card{width:min(400px,100%);background:rgba(255,255,255,.06);border:1px solid var(--navy-line);border-radius:16px;padding:28px 24px 24px}
+#gate img{height:28px;width:auto;display:block;margin:0 0 18px}
+#gate h1{font-weight:300;font-size:28px;letter-spacing:-.02em;margin:0 0 6px}
+#gate p{margin:0 0 18px;color:var(--on-mut);font-size:14px}
+#gate form{display:grid;gap:10px}
+#gate input{height:44px;border-radius:10px;border:1px solid var(--navy-line);background:rgba(255,255,255,.08);color:var(--on);padding:0 14px;font:500 15px "Hanken Grotesk",sans-serif}
+#gate input:focus{outline:2px solid var(--cyan);outline-offset:1px}
+#gate button{height:44px;border:0;border-radius:10px;background:#FFFFFF;color:var(--navy);font:600 15px "Hanken Grotesk",sans-serif;cursor:pointer}
+#gate button:hover{background:#E8E9EF}
+#gate .err{color:#F0909B;font-size:13px;min-height:1.2em;margin:0}
 </style>
+<script>
+(function () {
+  var KEY = "k4_demo_ok";
+  var EXPECT = "clinical123";
+  if (sessionStorage.getItem(KEY) === "1") return;
+  document.documentElement.classList.add("gated");
+  document.addEventListener("DOMContentLoaded", function () {
+    var gate = document.getElementById("gate");
+    if (!gate) return;
+    gate.hidden = false;
+    var form = document.getElementById("gateForm");
+    var input = document.getElementById("gatePw");
+    var err = document.getElementById("gateErr");
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      if (input.value === EXPECT) {
+        sessionStorage.setItem(KEY, "1");
+        document.documentElement.classList.remove("gated");
+        gate.hidden = true;
+      } else {
+        err.textContent = "Incorrect password";
+        input.select();
+      }
+    });
+    input.focus();
+  });
+})();
+</script>
 </head>
 <body>
+<div id="gate" hidden>
+  <div class="card">
+    <img src="logo-dark.png" alt="Kordata Dynamics" width="140" height="28">
+    <h1>K4 demo</h1>
+    <p>Enter the password to open the working prototype.</p>
+    <form id="gateForm">
+      <input id="gatePw" type="password" name="password" autocomplete="current-password" placeholder="Password" required>
+      <button type="submit">Continue</button>
+      <p class="err" id="gateErr" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</div>
 <header class="top"><div class="top-in">
   <div class="topnav">
     <a class="brand" href="#home" aria-label="K4 overview"><img src="logo-dark.png" alt="Kordata Dynamics" width="120" height="24"><b>K4</b></a>
