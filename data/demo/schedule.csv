@@ -1,0 +1,10 @@
+study_id,visit_code,visit_name,stipend_usd,partial_visit_usd,travel_cap_usd,source_page,quote
+DEMO-001,SCR,Screening,75,40,30,12,[DEMO] Screening: $75
+DEMO-001,V1,Day 1 (Baseline),100,50,30,12,[DEMO] Day 1 (Baseline): $100
+DEMO-001,V2,Week 2,75,40,30,12,[DEMO] Week 2: $75
+DEMO-001,V3,Week 4,100,50,30,12,[DEMO] Week 4: $100
+DEMO-001,V4,Week 8,75,40,30,12,[DEMO] Week 8: $75
+DEMO-001,V5,Week 12 / End of Treatment,150,75,30,12,[DEMO] Week 12 / End of Treatment: $150
+DEMO-001,FU,Follow-up (phone),25,0,0,12,[DEMO] Follow-up (phone): $25
+DEMO-001,UNS,Unscheduled,50,25,30,12,[DEMO] Unscheduled: $50
+DEMO-001,ET,Early Termination,75,40,30,12,[DEMO] Early Termination: $75

@@ -1,0 +1,94 @@
+line_id,category,visit_code,item_text,code,amount_usd,basis,overhead_included,source_page,quote
+L001,procedure,SCR,Informed consent,CONSENT,98.0,per visit,N,7,[DEMO] SCR Informed consent $98.00
+L002,procedure,SCR,Inclusion/exclusion criteria review,ELIG,92.0,per visit,N,7,[DEMO] SCR Inclusion/exclusion criteria review $92.00
+L003,procedure,SCR,Medical history,MH,64.0,per visit,N,7,[DEMO] SCR Medical history $64.00
+L004,procedure,SCR,Demographics,DEMOG,5.0,per visit,N,7,[DEMO] SCR Demographics $5.00
+L005,procedure,SCR,Complete physical examination,PE-FULL,83.0,per visit,N,7,[DEMO] SCR Complete physical examination $83.00
+L006,procedure,SCR,Vital signs,VITALS,19.0,per visit,N,7,[DEMO] SCR Vital signs $19.00
+L007,procedure,SCR,Height and weight,HT-WT,8.0,per visit,N,7,[DEMO] SCR Height and weight $8.00
+L008,procedure,SCR,Triplicate 12-lead ECG,ECG-12-TRIP,65.0,per visit,N,7,[DEMO] SCR Triplicate 12-lead ECG $65.00
+L009,procedure,SCR,"Blood sample collection (haematology, chemistry)",VENIPUNCTURE,30.0,per visit,N,7,"[DEMO] SCR Blood sample collection (haematology, chemistry) $30.00"
+L010,procedure,SCR,Sample processing and storage,LAB-PROC,27.0,per visit,N,7,[DEMO] SCR Sample processing and storage $27.00
+L011,procedure,SCR,Urinalysis,URINE,13.0,per visit,N,7,[DEMO] SCR Urinalysis $13.00
+L012,procedure,SCR,Urine pregnancy test,UPT,31.0,per visit,N,7,[DEMO] SCR Urine pregnancy test $31.00
+L013,procedure,SCR,Concomitant medication review,CM-REVIEW,11.0,per visit,N,7,[DEMO] SCR Concomitant medication review $11.00
+L014,procedure,SCR,Dual-energy X-ray absorptiometry (DXA) scan,UNMAPPED,180.0,per visit,N,7,[DEMO] SCR Dual-energy X-ray absorptiometry (DXA) scan $180.00
+L015,procedure,SCR,Investigator review,PI-VISIT,56.0,per visit,N,7,[DEMO] SCR Investigator review $56.00
+L016,procedure,SCR,Coordinator fee,CRC-VISIT,32.0,per visit,N,7,[DEMO] SCR Coordinator fee $32.00
+L017,procedure,V1,Inclusion/exclusion criteria review,ELIG,92.0,per visit,N,7,[DEMO] V1 Inclusion/exclusion criteria review $92.00
+L018,procedure,V1,Symptom-directed physical examination,PE-BRIEF,56.0,per visit,N,7,[DEMO] V1 Symptom-directed physical examination $56.00
+L019,procedure,V1,Vital signs,VITALS,19.0,per visit,N,7,[DEMO] V1 Vital signs $19.00
+L020,procedure,V1,Triplicate 12-lead ECG,ECG-12-TRIP,65.0,per visit,N,7,[DEMO] V1 Triplicate 12-lead ECG $65.00
+L021,procedure,V1,"Blood sample collection (haematology, chemistry)",VENIPUNCTURE,30.0,per visit,N,7,"[DEMO] V1 Blood sample collection (haematology, chemistry) $30.00"
+L022,procedure,V1,Sample processing and storage,LAB-PROC,27.0,per visit,N,7,[DEMO] V1 Sample processing and storage $27.00
+L023,procedure,V1,Pharmacokinetic sample,PK-SAMPLE,31.0,per visit,N,7,[DEMO] V1 Pharmacokinetic sample $31.00
+L024,procedure,V1,Urinalysis,URINE,13.0,per visit,N,7,[DEMO] V1 Urinalysis $13.00
+L025,procedure,V1,Urine pregnancy test,UPT,31.0,per visit,N,7,[DEMO] V1 Urine pregnancy test $31.00
+L026,procedure,V1,Study drug dispensing and accountability,IP-DISP,35.0,per visit,N,7,[DEMO] V1 Study drug dispensing and accountability $35.00
+L027,procedure,V1,First dose administered in clinic with 2 h observation,IP-ADMIN,90.0,per visit,N,7,[DEMO] V1 First dose administered in clinic with 2 h observation $90.00
+L028,procedure,V1,Quality of Life Questionnaire (QOL-10),QUEST,16.0,per visit,N,7,[DEMO] V1 Quality of Life Questionnaire (QOL-10) $16.00
+L029,procedure,V1,Adverse event assessment,AE-REVIEW,50.0,per visit,N,7,[DEMO] V1 Adverse event assessment $50.00
+L030,procedure,V1,Concomitant medication review,CM-REVIEW,11.0,per visit,N,7,[DEMO] V1 Concomitant medication review $11.00
+L031,procedure,V1,Investigator review,PI-VISIT,56.0,per visit,N,7,[DEMO] V1 Investigator review $56.00
+L032,procedure,V1,Coordinator fee,CRC-VISIT,32.0,per visit,N,7,[DEMO] V1 Coordinator fee $32.00
+L033,procedure,V2,Symptom-directed physical examination,PE-BRIEF,56.0,per visit,N,7,[DEMO] V2 Symptom-directed physical examination $56.00
+L034,procedure,V2,Vital signs,VITALS,19.0,per visit,N,7,[DEMO] V2 Vital signs $19.00
+L035,procedure,V2,"Blood sample collection (haematology, chemistry)",VENIPUNCTURE,30.0,per visit,N,7,"[DEMO] V2 Blood sample collection (haematology, chemistry) $30.00"
+L036,procedure,V2,Sample processing and storage,LAB-PROC,27.0,per visit,N,7,[DEMO] V2 Sample processing and storage $27.00
+L037,procedure,V2,Adverse event assessment,AE-REVIEW,50.0,per visit,N,7,[DEMO] V2 Adverse event assessment $50.00
+L038,procedure,V2,Concomitant medication review,CM-REVIEW,11.0,per visit,N,7,[DEMO] V2 Concomitant medication review $11.00
+L039,procedure,V2,Investigator review,PI-VISIT,56.0,per visit,N,7,[DEMO] V2 Investigator review $56.00
+L040,procedure,V2,Coordinator fee,CRC-VISIT,32.0,per visit,N,7,[DEMO] V2 Coordinator fee $32.00
+L041,procedure,V3,Symptom-directed physical examination,PE-BRIEF,56.0,per visit,N,7,[DEMO] V3 Symptom-directed physical examination $56.00
+L042,procedure,V3,Vital signs,VITALS,19.0,per visit,N,7,[DEMO] V3 Vital signs $19.00
+L043,procedure,V3,Triplicate 12-lead ECG,ECG-12-TRIP,65.0,per visit,N,7,[DEMO] V3 Triplicate 12-lead ECG $65.00
+L044,procedure,V3,"Blood sample collection (haematology, chemistry)",VENIPUNCTURE,30.0,per visit,N,7,"[DEMO] V3 Blood sample collection (haematology, chemistry) $30.00"
+L045,procedure,V3,Sample processing and storage,LAB-PROC,27.0,per visit,N,7,[DEMO] V3 Sample processing and storage $27.00
+L046,procedure,V3,Study drug dispensing and accountability,IP-DISP,35.0,per visit,N,7,[DEMO] V3 Study drug dispensing and accountability $35.00
+L047,procedure,V3,Quality of Life Questionnaire (QOL-10),QUEST,16.0,per visit,N,7,[DEMO] V3 Quality of Life Questionnaire (QOL-10) $16.00
+L048,procedure,V3,Adverse event assessment,AE-REVIEW,50.0,per visit,N,7,[DEMO] V3 Adverse event assessment $50.00
+L049,procedure,V3,Concomitant medication review,CM-REVIEW,11.0,per visit,N,7,[DEMO] V3 Concomitant medication review $11.00
+L050,procedure,V3,Investigator review,PI-VISIT,56.0,per visit,N,7,[DEMO] V3 Investigator review $56.00
+L051,procedure,V3,Coordinator fee,CRC-VISIT,32.0,per visit,N,7,[DEMO] V3 Coordinator fee $32.00
+L052,procedure,V4,Symptom-directed physical examination,PE-BRIEF,56.0,per visit,N,7,[DEMO] V4 Symptom-directed physical examination $56.00
+L053,procedure,V4,Vital signs,VITALS,19.0,per visit,N,7,[DEMO] V4 Vital signs $19.00
+L054,procedure,V4,"Blood sample collection (haematology, chemistry)",VENIPUNCTURE,30.0,per visit,N,7,"[DEMO] V4 Blood sample collection (haematology, chemistry) $30.00"
+L055,procedure,V4,Sample processing and storage,LAB-PROC,27.0,per visit,N,7,[DEMO] V4 Sample processing and storage $27.00
+L056,procedure,V4,Study drug dispensing and accountability,IP-DISP,35.0,per visit,N,7,[DEMO] V4 Study drug dispensing and accountability $35.00
+L057,procedure,V4,Adverse event assessment,AE-REVIEW,50.0,per visit,N,7,[DEMO] V4 Adverse event assessment $50.00
+L058,procedure,V4,Concomitant medication review,CM-REVIEW,11.0,per visit,N,7,[DEMO] V4 Concomitant medication review $11.00
+L059,procedure,V4,Investigator review,PI-VISIT,56.0,per visit,N,7,[DEMO] V4 Investigator review $56.00
+L060,procedure,V4,Coordinator fee,CRC-VISIT,32.0,per visit,N,7,[DEMO] V4 Coordinator fee $32.00
+L061,procedure,V5,Complete physical examination,PE-FULL,83.0,per visit,N,7,[DEMO] V5 Complete physical examination $83.00
+L062,procedure,V5,Vital signs,VITALS,19.0,per visit,N,7,[DEMO] V5 Vital signs $19.00
+L063,procedure,V5,Height and weight,HT-WT,8.0,per visit,N,7,[DEMO] V5 Height and weight $8.00
+L064,procedure,V5,Triplicate 12-lead ECG,ECG-12-TRIP,65.0,per visit,N,7,[DEMO] V5 Triplicate 12-lead ECG $65.00
+L065,procedure,V5,"Blood sample collection (haematology, chemistry)",VENIPUNCTURE,30.0,per visit,N,7,"[DEMO] V5 Blood sample collection (haematology, chemistry) $30.00"
+L066,procedure,V5,Sample processing and storage,LAB-PROC,27.0,per visit,N,7,[DEMO] V5 Sample processing and storage $27.00
+L067,procedure,V5,Urinalysis,URINE,13.0,per visit,N,7,[DEMO] V5 Urinalysis $13.00
+L068,procedure,V5,Quality of Life Questionnaire (QOL-10),QUEST,16.0,per visit,N,7,[DEMO] V5 Quality of Life Questionnaire (QOL-10) $16.00
+L069,procedure,V5,Adverse event assessment,AE-REVIEW,50.0,per visit,N,7,[DEMO] V5 Adverse event assessment $50.00
+L070,procedure,V5,Concomitant medication review,CM-REVIEW,11.0,per visit,N,7,[DEMO] V5 Concomitant medication review $11.00
+L071,procedure,V5,Dual-energy X-ray absorptiometry (DXA) scan,UNMAPPED,180.0,per visit,N,7,[DEMO] V5 Dual-energy X-ray absorptiometry (DXA) scan $180.00
+L072,procedure,V5,Investigator review,PI-VISIT,56.0,per visit,N,7,[DEMO] V5 Investigator review $56.00
+L073,procedure,V5,Coordinator fee,CRC-VISIT,32.0,per visit,N,7,[DEMO] V5 Coordinator fee $32.00
+L074,procedure,FU,Adverse event assessment,AE-REVIEW,50.0,per visit,N,7,[DEMO] FU Adverse event assessment $50.00
+L075,procedure,FU,Concomitant medication review,CM-REVIEW,11.0,per visit,N,7,[DEMO] FU Concomitant medication review $11.00
+L076,procedure,FU,Telephone follow-up,PHONE-VISIT,22.0,per visit,N,7,[DEMO] FU Telephone follow-up $22.00
+L077,procedure,FU,Coordinator fee,CRC-VISIT,32.0,per visit,N,7,[DEMO] FU Coordinator fee $32.00
+L078,procedure,ET,Complete physical examination,PE-FULL,83.0,per visit,N,7,[DEMO] ET Complete physical examination $83.00
+L079,procedure,ET,Vital signs,VITALS,19.0,per visit,N,7,[DEMO] ET Vital signs $19.00
+L080,procedure,ET,Single 12-lead ECG,ECG-12,61.0,per visit,N,7,[DEMO] ET Single 12-lead ECG $61.00
+L081,procedure,ET,"Blood sample collection (haematology, chemistry)",VENIPUNCTURE,30.0,per visit,N,7,"[DEMO] ET Blood sample collection (haematology, chemistry) $30.00"
+L082,procedure,ET,Sample processing and storage,LAB-PROC,27.0,per visit,N,7,[DEMO] ET Sample processing and storage $27.00
+L083,procedure,ET,Adverse event assessment,AE-REVIEW,50.0,per visit,N,7,[DEMO] ET Adverse event assessment $50.00
+L084,procedure,ET,Concomitant medication review,CM-REVIEW,11.0,per visit,N,7,[DEMO] ET Concomitant medication review $11.00
+L085,procedure,ET,Investigator review,PI-VISIT,56.0,per visit,N,7,[DEMO] ET Investigator review $56.00
+L086,procedure,ET,Coordinator fee,CRC-VISIT,32.0,per visit,N,7,[DEMO] ET Coordinator fee $32.00
+L087,fee,,Study start-up fee,STARTUP,8000,one-time,N,9,[DEMO] Study start-up fee
+L088,fee,,Pharmacy set-up,PHARM-STARTUP,1000,one-time,N,9,[DEMO] Pharmacy set-up
+L089,fee,,"Screen failures paid at the Screening visit rate, max 1 per randomized participant",SCREEN-FAIL,,per screen failure,N,9,"[DEMO] Screen failures paid at the Screening visit rate, max 1 per randomized participant"
+L090,fee,,Unscheduled visit,UNSCHED,300,per occurrence,N,9,[DEMO] Unscheduled visit
+L091,fee,,Close-out fee,CLOSEOUT,1500,one-time,N,9,[DEMO] Close-out fee
+L092,fee,,Participant stipends reimbursed at cost,STIPEND-PT,,pass-through at cost,N,9,[DEMO] Participant stipends reimbursed at cost
+L093,overhead,,Overhead 15% applied to per-visit procedure costs,OVERHEAD,0.15,percent,,9,[DEMO] Overhead 15%

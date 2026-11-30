@@ -1,0 +1,203 @@
+{
+ "thresholds": {
+  "payment_overdue_days": 7,
+  "payment_individual_approval_limit_usd": 250,
+  "sponsor_invoice_lag_days": 30,
+  "participant_annual_tax_flag_usd": 2000,
+  "calibration_warning_days": 30
+ },
+ "site": "Kordata Bakersfield",
+ "budget": {
+  "routine_visits_exclude": [
+   "UNS",
+   "ET"
+  ],
+  "invoiceable_visits": [
+   "UNS"
+  ],
+  "materiality_usd": 100,
+  "terms": {
+   "holdback_pct_max": 10,
+   "net_days_max": 45,
+   "payment_frequency_preferred": [
+    "monthly",
+    "quarterly"
+   ],
+   "overhead_pct_min": 25,
+   "escalator_required_if_months_over": 24,
+   "escalator_pct_min": 3,
+   "startup_must_be_non_refundable": true,
+   "screen_fail_cap_review": true,
+   "unlisted_procedures_clause_required": true
+  },
+  "priorities": {
+   "P1": [
+    "BELOW_COST",
+    "MISSING_PROCEDURE",
+    "NO_RATE",
+    "MISSING_MUST_HAVE_FEE"
+   ],
+   "P2": [
+    "BELOW_TARGET",
+    "FEE_BELOW_RATE",
+    "TERM"
+   ],
+   "P3": [
+    "MISSING_OPTIONAL_FEE"
+   ]
+  }
+ },
+ "studies": {
+  "KDX-301": {
+   "enrollment": 24,
+   "reimbursed": true,
+   "sponsor": "Northwind Therapeutics",
+   "sponsor_contact": "KDX-301 Study Manager <kdx301.studymanager@northwind.example>"
+  },
+  "KDX-118": {
+   "enrollment": 40,
+   "reimbursed": true,
+   "sponsor": "Contoso Pharma",
+   "sponsor_contact": "KDX-118 Clinical Operations <kdx118.clinops@contoso.example>"
+  },
+  "DEMO-001": {
+   "enrollment": 12,
+   "reimbursed": true,
+   "sponsor": "Example Pharma Inc."
+  }
+ },
+ "units": {
+  "defaults": {
+   "expected_interval_min": 5,
+   "gap_threshold_min": 30
+  },
+  "units": [
+   {
+    "unit_id": "FR-01",
+    "type": "refrigerator",
+    "location": "IP storage room, locked",
+    "sensor_id": "S-1001",
+    "range_c": [
+     2.0,
+     8.0
+    ],
+    "alarm_delay_min": 15,
+    "studies": [
+     "KDX-301",
+     "KDX-118"
+    ],
+    "contents": "KDX-301 study drug (pens) and KDX-118 vaccine vials",
+    "probe": "glycol-buffered",
+    "calibration_due": "2026-12-12",
+    "make": "Polar Lab Systems",
+    "model": "PLS-R23 pharmacy refrigerator",
+    "serial": "PR23-04417",
+    "service": {
+     "name": "Polar Lab Systems service",
+     "email": "service@polarlab.example",
+     "phone": "(800) 555-0123"
+    }
+   },
+   {
+    "unit_id": "FZ-01",
+    "type": "freezer_-20",
+    "location": "Lab",
+    "sensor_id": "S-1002",
+    "range_c": [
+     -25.0,
+     -15.0
+    ],
+    "alarm_delay_min": 15,
+    "studies": [
+     "KDX-301"
+    ],
+    "contents": "Central-lab kits and serum aliquots awaiting shipment",
+    "probe": "glycol-buffered",
+    "calibration_due": "2027-04-10",
+    "make": "Polar Lab Systems",
+    "model": "PLS-F20 laboratory freezer",
+    "serial": "PF20-11872",
+    "service": {
+     "name": "Polar Lab Systems service",
+     "email": "service@polarlab.example",
+     "phone": "(800) 555-0123"
+    }
+   },
+   {
+    "unit_id": "ULT-01",
+    "type": "freezer_-80",
+    "location": "Lab",
+    "sensor_id": "S-1003",
+    "range_c": [
+     -90.0,
+     -60.0
+    ],
+    "alarm_delay_min": 30,
+    "studies": [
+     "KDX-301"
+    ],
+    "contents": "KDX-301 PK and biomarker samples",
+    "probe": "thermocouple",
+    "calibration_due": "2027-05-31",
+    "make": "Cryonix Scientific",
+    "model": "CX-ULT 700 upright \u221280 \u00b0C freezer",
+    "serial": "CX7-2209-0381",
+    "service": {
+     "name": "Cryonix Scientific service desk",
+     "email": "service@cryonix.example",
+     "phone": "(800) 555-0148"
+    },
+    "installed": "2021-03"
+   },
+   {
+    "unit_id": "RT-01",
+    "type": "room",
+    "location": "IP storage room (ambient)",
+    "sensor_id": "S-1004",
+    "range_c": [
+     15.0,
+     25.0
+    ],
+    "alarm_delay_min": 60,
+    "studies": [],
+    "contents": "Room-temperature supplies",
+    "probe": "air",
+    "calibration_due": "2027-07-02",
+    "make": "",
+    "model": "",
+    "serial": "",
+    "service": null
+   }
+  ]
+ },
+ "moduleMap": {
+  "CONSENT": "SUBJ-006",
+  "ELIG": "SUBJ-007",
+  "MH": "SUBJ-009",
+  "DEMOG": "MOD-OTHER",
+  "PE-FULL": "MOD-PE",
+  "PE-BRIEF": "MOD-PE",
+  "VITALS": "MOD-VITALS",
+  "HT-WT": "MOD-HTWT",
+  "ECG-12": "MOD-ECG",
+  "ECG-12-TRIP": "MOD-ECG",
+  "VENIPUNCTURE": "MOD-LABS",
+  "LAB-PROC": "MOD-LABS",
+  "PK-SAMPLE": "MOD-LABS",
+  "URINE": "MOD-LABS",
+  "LAB-SHIP": "LAB-002",
+  "LAB-LOCAL": "MOD-LABS",
+  "UPT": "MOD-UPT",
+  "IP-DISP": "MOD-IP",
+  "IP-ADMIN": "MOD-IP",
+  "AE-REVIEW": "MOD-AE",
+  "CM-REVIEW": "MOD-CM",
+  "QUEST": "MOD-Q",
+  "PHONE-VISIT": "MOD-STATUS",
+  "PI-VISIT": "MOD-SIGN",
+  "CRC-VISIT": "",
+  "EDC-ENTRY": "",
+  "STIPEND": "MOD-STIPEND",
+  "UNMAPPED": "MOD-OTHER"
+ }
+}

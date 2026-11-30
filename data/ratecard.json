@@ -1,0 +1,283 @@
+{
+ "label": "Illustrative rate card v0.1 (placeholder values)",
+ "procs": {
+  "CONSENT": {
+   "name": "Informed consent process",
+   "full": 125.6,
+   "target": 144.44
+  },
+  "ELIG": {
+   "name": "Inclusion/exclusion review",
+   "full": 100.2667,
+   "target": 115.3067
+  },
+  "MH": {
+   "name": "Medical history",
+   "full": 73.6,
+   "target": 84.64
+  },
+  "DEMOG": {
+   "name": "Demographics",
+   "full": 5.0667,
+   "target": 5.8267
+  },
+  "PE-FULL": {
+   "name": "Full physical exam",
+   "full": 111.7333,
+   "target": 128.4933
+  },
+  "PE-BRIEF": {
+   "name": "Brief / symptom-directed exam",
+   "full": 53.3333,
+   "target": 61.3333
+  },
+  "VITALS": {
+   "name": "Vital signs",
+   "full": 17.1667,
+   "target": 19.7417
+  },
+  "HT-WT": {
+   "name": "Height and weight",
+   "full": 7.3333,
+   "target": 8.4333
+  },
+  "ECG-12": {
+   "name": "12-lead ECG, single",
+   "full": 58.6667,
+   "target": 67.4667
+  },
+  "ECG-12-TRIP": {
+   "name": "12-lead ECG, triplicate",
+   "full": 78.3333,
+   "target": 90.0833
+  },
+  "VENIPUNCTURE": {
+   "name": "Blood draw",
+   "full": 22.9,
+   "target": 26.335
+  },
+  "LAB-PROC": {
+   "name": "Sample processing",
+   "full": 31.5833,
+   "target": 36.3208
+  },
+  "PK-SAMPLE": {
+   "name": "Timed PK sample (per visit)",
+   "full": 32.1333,
+   "target": 36.9533
+  },
+  "URINE": {
+   "name": "Urine collection",
+   "full": 12.3333,
+   "target": 14.1833
+  },
+  "UPT": {
+   "name": "Urine pregnancy test",
+   "full": 29.6667,
+   "target": 34.1167
+  },
+  "LAB-LOCAL": {
+   "name": "Local lab test (each)",
+   "full": 61.3167,
+   "target": 70.5142
+  },
+  "LAB-SHIP": {
+   "name": "Sample shipment preparation",
+   "full": 39.0167,
+   "target": 44.8692
+  },
+  "IP-DISP": {
+   "name": "IP dispensing and accountability",
+   "full": 40.1333,
+   "target": 46.1533
+  },
+  "IP-ADMIN": {
+   "name": "IP administration in clinic incl. observation",
+   "full": 147.5833,
+   "target": 169.7208
+  },
+  "AE-REVIEW": {
+   "name": "Adverse event assessment",
+   "full": 63.4667,
+   "target": 72.9867
+  },
+  "CM-REVIEW": {
+   "name": "Concomitant medication review",
+   "full": 10.1333,
+   "target": 11.6533
+  },
+  "QUEST": {
+   "name": "Questionnaire / scale (each)",
+   "full": 15.2,
+   "target": 17.48
+  },
+  "PHONE-VISIT": {
+   "name": "Telephone visit",
+   "full": 20.2667,
+   "target": 23.3067
+  },
+  "PI-VISIT": {
+   "name": "Investigator oversight per visit",
+   "full": 80,
+   "target": 92
+  },
+  "CRC-VISIT": {
+   "name": "Coordinator visit management",
+   "full": 60.8,
+   "target": 69.92
+  },
+  "EDC-ENTRY": {
+   "name": "eCRF data entry and queries per visit",
+   "full": 45.6,
+   "target": 52.44
+  }
+ },
+ "fees": {
+  "STARTUP": {
+   "name": "Study start-up",
+   "basis": "one-time, non-refundable",
+   "price": 12000,
+   "must": true
+  },
+  "IRB-INITIAL": {
+   "name": "IRB initial review",
+   "basis": "pass-through at cost",
+   "price": null,
+   "must": false
+  },
+  "IRB-CONTINUING": {
+   "name": "IRB continuing review",
+   "basis": "pass-through, annual",
+   "price": null,
+   "must": false
+  },
+  "IRB-AMEND": {
+   "name": "IRB amendment review",
+   "basis": "pass-through per amendment",
+   "price": null,
+   "must": false
+  },
+  "REG-AMEND": {
+   "name": "Amendment implementation",
+   "basis": "per amendment",
+   "price": 1875,
+   "must": true
+  },
+  "RECONSENT": {
+   "name": "Re-consent",
+   "basis": "per participant per occurrence",
+   "price": 187.5,
+   "must": true
+  },
+  "PHARM-STARTUP": {
+   "name": "Pharmacy set-up",
+   "basis": "one-time",
+   "price": 2500,
+   "must": false
+  },
+  "PHARM-MAINT": {
+   "name": "IP storage and maintenance",
+   "basis": "per month",
+   "price": 312.5,
+   "must": false
+  },
+  "SCREEN-FAIL": {
+   "name": "Screen failure",
+   "basis": "per screen failure = screening visit price",
+   "price": null,
+   "must": true
+  },
+  "UNSCHED": {
+   "name": "Unscheduled visit",
+   "basis": "per occurrence + procedures done",
+   "price": 500,
+   "must": true
+  },
+  "SAE": {
+   "name": "SAE reporting",
+   "basis": "per SAE",
+   "price": 625,
+   "must": true
+  },
+  "MONITOR": {
+   "name": "Monitoring visits beyond included",
+   "basis": "per visit",
+   "price": 375,
+   "must": false
+  },
+  "AUDIT": {
+   "name": "Audit / inspection support",
+   "basis": "per day",
+   "price": 1875,
+   "must": false
+  },
+  "ARCHIVE": {
+   "name": "Record storage / archiving",
+   "basis": "one-time",
+   "price": 2500,
+   "must": true
+  },
+  "CLOSEOUT": {
+   "name": "Close-out",
+   "basis": "one-time",
+   "price": 3000,
+   "must": true
+  },
+  "ADVERT": {
+   "name": "Advertising / recruitment",
+   "basis": "pass-through at cost",
+   "price": null,
+   "must": false
+  },
+  "STIPEND-PT": {
+   "name": "Participant stipends and travel",
+   "basis": "pass-through at cost",
+   "price": null,
+   "must": true
+  },
+  "STIPEND-ADMIN": {
+   "name": "Admin on participant payments",
+   "basis": "% of payments",
+   "price": 0.1,
+   "must": false
+  },
+  "SHIPPING": {
+   "name": "Shipping / dry ice",
+   "basis": "pass-through at cost",
+   "price": null,
+   "must": false
+  },
+  "EQUIP": {
+   "name": "Equipment not supplied",
+   "basis": "pass-through / rental",
+   "price": null,
+   "must": false
+  },
+  "TRAINING": {
+   "name": "Training beyond SIV",
+   "basis": "per hour",
+   "price": 93.75,
+   "must": false
+  },
+  "INVESTIGATOR-MTG": {
+   "name": "Investigator meeting",
+   "basis": "per meeting + travel at cost",
+   "price": 2000,
+   "must": false
+  },
+  "SYSTEMS": {
+   "name": "Sponsor systems set-up",
+   "basis": "per system",
+   "price": 500,
+   "must": false
+  },
+  "QUERY-POSTLOCK": {
+   "name": "Queries after lock / close-out",
+   "basis": "per hour",
+   "price": 93.75,
+   "must": false
+  }
+ },
+ "overhead": 0.25,
+ "margin": 0.15
+}

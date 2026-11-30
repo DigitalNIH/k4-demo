@@ -1,0 +1,322 @@
+[
+ {
+  "id": "SITE-001",
+  "doc": "Front desk participant sign-in log",
+  "scope": "Site",
+  "purpose": "Arrival times for participant visits; minimal information only (no study name or reason for visit)",
+  "status": "Starter",
+  "section": "site operations"
+ },
+ {
+  "id": "SITE-002",
+  "doc": "Visitor & monitor sign-in log",
+  "scope": "Site",
+  "purpose": "CRAs, auditors, vendors entering the site",
+  "status": "To draft",
+  "section": "site operations"
+ },
+ {
+  "id": "SITE-003",
+  "doc": "Monitoring visit log",
+  "scope": "Study",
+  "purpose": "Every sponsor monitoring visit, its type and follow-up letter",
+  "status": "Starter",
+  "section": "site operations"
+ },
+ {
+  "id": "SITE-004",
+  "doc": "Delegation of authority log",
+  "scope": "Study",
+  "purpose": "Who may perform which study tasks, signed by the PI",
+  "status": "Sponsor (fallback: to draft)",
+  "section": "site operations"
+ },
+ {
+  "id": "SITE-005",
+  "doc": "Site signature & initials log",
+  "scope": "Site",
+  "purpose": "Traces initials on any record to a named person",
+  "status": "Starter",
+  "section": "site operations"
+ },
+ {
+  "id": "SITE-006",
+  "doc": "Study-specific training log",
+  "scope": "Study",
+  "purpose": "Protocol, amendment and system training per staff member",
+  "status": "Starter",
+  "section": "site operations"
+ },
+ {
+  "id": "SITE-007",
+  "doc": "Equipment maintenance & calibration log",
+  "scope": "Site",
+  "purpose": "Centrifuges, scales, BP monitors, ECG, thermometers: service and calibration dates",
+  "status": "To draft",
+  "section": "site operations"
+ },
+ {
+  "id": "SITE-008",
+  "doc": "Regulatory binder / ISF index",
+  "scope": "Study",
+  "purpose": "Table of contents for the investigator site file",
+  "status": "To draft",
+  "section": "site operations"
+ },
+ {
+  "id": "SITE-009",
+  "doc": "Communication log",
+  "scope": "Study",
+  "purpose": "Significant phone/email contacts with sponsor, CRO, IRB",
+  "status": "To draft",
+  "section": "site operations"
+ },
+ {
+  "id": "SITE-010",
+  "doc": "Staff credentials tracker",
+  "scope": "Site",
+  "purpose": "CVs, licences, GCP and HSP training, expiry dates",
+  "status": "To draft",
+  "section": "site operations"
+ },
+ {
+  "id": "PHARM-001",
+  "doc": "IP shipment receipt log",
+  "scope": "Study",
+  "purpose": "Each shipment received: condition, temperature monitor status, quantities",
+  "status": "Starter",
+  "section": "investigational product"
+ },
+ {
+  "id": "PHARM-002",
+  "doc": "IP accountability log (master)",
+  "scope": "Study",
+  "purpose": "Running balance by lot/kit: received, dispensed, returned, destroyed",
+  "status": "Starter",
+  "section": "investigational product"
+ },
+ {
+  "id": "PHARM-003",
+  "doc": "Subject IP dispensing & return log",
+  "scope": "Subject",
+  "purpose": "Kits dispensed to and returned by one participant; compliance count",
+  "status": "To draft",
+  "section": "investigational product"
+ },
+ {
+  "id": "PHARM-004",
+  "doc": "Temperature log \u2014 manual",
+  "scope": "Site",
+  "purpose": "Daily min/max/current readings per unit (backup to monitoring system)",
+  "status": "Starter",
+  "section": "investigational product"
+ },
+ {
+  "id": "PHARM-005",
+  "doc": "IP return / destruction log",
+  "scope": "Study",
+  "purpose": "IP sent back to sponsor or destroyed on site, with authorisation",
+  "status": "Sponsor (fallback: to draft)",
+  "section": "investigational product"
+ },
+ {
+  "id": "PHARM-006",
+  "doc": "IP storage area access log",
+  "scope": "Site",
+  "purpose": "Who accessed the locked IP storage and when",
+  "status": "To draft",
+  "section": "investigational product"
+ },
+ {
+  "id": "PHARM-007",
+  "doc": "Temperature excursion report",
+  "scope": "Site",
+  "purpose": "Facts of an excursion, product affected, quarantine, sponsor decision",
+  "status": "To draft (KD-TMP drafts instances)",
+  "section": "investigational product"
+ },
+ {
+  "id": "LAB-001",
+  "doc": "Specimen collection & processing log",
+  "scope": "Study",
+  "purpose": "Collection time, processing steps and times, storage, per specimen",
+  "status": "Starter",
+  "section": "specimens and kits"
+ },
+ {
+  "id": "LAB-002",
+  "doc": "Specimen shipping log",
+  "scope": "Study",
+  "purpose": "Shipments to central lab: airbill, contents, condition, temperature",
+  "status": "Starter",
+  "section": "specimens and kits"
+ },
+ {
+  "id": "LAB-003",
+  "doc": "Lab kit inventory & expiry log",
+  "scope": "Study",
+  "purpose": "Kits received, used, expiring; reorder trigger",
+  "status": "Starter",
+  "section": "specimens and kits"
+ },
+ {
+  "id": "LAB-004",
+  "doc": "Lab certification & normal ranges tracker",
+  "scope": "Site",
+  "purpose": "CLIA/CAP certificates and normal-range versions per lab",
+  "status": "To draft",
+  "section": "specimens and kits"
+ },
+ {
+  "id": "LAB-005",
+  "doc": "Specimen storage inventory",
+  "scope": "Study",
+  "purpose": "Freezer location of stored samples until shipment",
+  "status": "To draft",
+  "section": "specimens and kits"
+ },
+ {
+  "id": "SUBJ-001",
+  "doc": "Pre-screening log",
+  "scope": "Study",
+  "purpose": "De-identified record of people considered and why they did or did not proceed",
+  "status": "To draft",
+  "section": "participant records"
+ },
+ {
+  "id": "SUBJ-002",
+  "doc": "Screening & enrollment log",
+  "scope": "Study",
+  "purpose": "Every consented participant: screening outcome, randomisation, reason for screen failure",
+  "status": "Starter",
+  "section": "participant records"
+ },
+ {
+  "id": "SUBJ-003",
+  "doc": "Subject identification code list",
+  "scope": "Study",
+  "purpose": "Links subject ID to identity. Confidential: kept at site only, never shared with agents",
+  "status": "To draft",
+  "section": "participant records"
+ },
+ {
+  "id": "SUBJ-004",
+  "doc": "Adverse event log",
+  "scope": "Subject",
+  "purpose": "All AEs with onset, severity, seriousness, relatedness, outcome",
+  "status": "Starter",
+  "section": "participant records"
+ },
+ {
+  "id": "SUBJ-005",
+  "doc": "Concomitant medication log",
+  "scope": "Subject",
+  "purpose": "All medications from the protocol's look-back date",
+  "status": "Starter",
+  "section": "participant records"
+ },
+ {
+  "id": "SUBJ-006",
+  "doc": "Informed consent process checklist",
+  "scope": "Subject",
+  "purpose": "Documents each consent/re-consent discussion, including California Experimental Subject's Bill of Rights",
+  "status": "Starter",
+  "section": "participant records"
+ },
+ {
+  "id": "SUBJ-007",
+  "doc": "Eligibility checklist",
+  "scope": "Subject",
+  "purpose": "Each inclusion/exclusion criterion verbatim with met/not met and source",
+  "status": "Starter (study-specific; built from `eligibility.csv`)",
+  "section": "participant records"
+ },
+ {
+  "id": "SUBJ-008",
+  "doc": "Visit source worksheet",
+  "scope": "Subject",
+  "purpose": "Modular worksheet per visit, assembled from the SoA",
+  "status": "Starter (modules)",
+  "section": "participant records"
+ },
+ {
+  "id": "SUBJ-009",
+  "doc": "Medical history form",
+  "scope": "Subject",
+  "purpose": "Relevant history and ongoing conditions at screening",
+  "status": "To draft",
+  "section": "participant records"
+ },
+ {
+  "id": "SUBJ-010",
+  "doc": "Visit tracking calendar",
+  "scope": "Subject",
+  "purpose": "Target dates and windows for every visit from Day 1",
+  "status": "To draft",
+  "section": "participant records"
+ },
+ {
+  "id": "SUBJ-011",
+  "doc": "Participant payment receipt",
+  "scope": "Subject",
+  "purpose": "Participant acknowledgement of stipend/reimbursement (feeds KD-PAY)",
+  "status": "To draft",
+  "section": "participant records"
+ },
+ {
+  "id": "SUBJ-012",
+  "doc": "Early termination / withdrawal form",
+  "scope": "Subject",
+  "purpose": "Date, reason, follow-up agreed",
+  "status": "To draft",
+  "section": "participant records"
+ },
+ {
+  "id": "SUBJ-013",
+  "doc": "SAE initial report worksheet",
+  "scope": "Subject",
+  "purpose": "Site's own record of SAE facts and reporting timeline before sponsor form",
+  "status": "To draft",
+  "section": "participant records"
+ },
+ {
+  "id": "QA-001",
+  "doc": "Protocol deviation log",
+  "scope": "Study",
+  "purpose": "Every deviation, its impact, and IRB/sponsor reporting",
+  "status": "Starter",
+  "section": "quality"
+ },
+ {
+  "id": "QA-002",
+  "doc": "Note-to-file",
+  "scope": "Study",
+  "purpose": "Signed explanation of an event, gap or correction",
+  "status": "Starter",
+  "section": "quality"
+ },
+ {
+  "id": "QA-003",
+  "doc": "Monitoring follow-up action tracker",
+  "scope": "Study",
+  "purpose": "Open items from CRA follow-up letters until closed",
+  "status": "To draft",
+  "section": "quality"
+ },
+ {
+  "id": "QA-004",
+  "doc": "Certified copy attestation",
+  "scope": "Study",
+  "purpose": "Certifies a copy is complete and accurate",
+  "status": "To draft",
+  "section": "quality"
+ },
+ {
+  "id": "QA-005",
+  "doc": "Source data location list",
+  "scope": "Study",
+  "purpose": "For each data point, where it is first recorded (source agreement for the sponsor)",
+  "status": "To draft (KD-SRC generates per study)",
+  "section": "quality"
+ }
+]

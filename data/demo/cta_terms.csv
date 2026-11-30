@@ -1,0 +1,11 @@
+term,value,source_page,quote
+holdback_pct,15,14,[DEMO] Sponsor will withhold fifteen percent (15%)
+net_days,60,14,[DEMO] within sixty (60) days
+payment_frequency,quarterly,14,[DEMO] payments made quarterly
+overhead_pct,15,9,[DEMO] Overhead 15%
+escalator_pct,0,0,[DEMO] not addressed
+study_duration_months,30,3,[DEMO] approximately 30 months
+startup_refundable,yes,13,[DEMO] refundable if no participant is enrolled
+screen_fail_cap,1:1,9,[DEMO] max 1 per randomized participant
+unlisted_procedures_clause,no,0,[DEMO] not addressed
+invoiceables_overhead,no,9,[DEMO] applied to per-visit procedure costs
